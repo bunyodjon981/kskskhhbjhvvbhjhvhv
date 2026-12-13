@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ProfilAnaliz</string>
+    <string name="social_section_title">Bizning ijtimoiy tarmoqlarimiz</string>
+    <string name="social_telegram_title">Telegram</string>
+    <string name="social_telegram_handle">\@ProfilAnaliz_rasmiy</string>
+    <string name="social_telegram_cd">Telegram kanali</string>
+    <string name="social_instagram_title">Instagram</string>
+    <string name="social_instagram_handle">\@profil.analiz_mobile</string>
+    <string name="social_instagram_cd">Instagram sahifasi</string>
+</resources>

@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <path android:pathData="M13,2L35,2A11,11 0 0,1 46,13L46,35A11,11 0 0,1 35,46L13,46A11,11 0 0,1 2,35L2,13A11,11 0 0,1 13,2Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="42"
+                android:endY="6"
+                android:startX="6"
+                android:startY="44"
+                android:type="linear">
+                <item
+                    android:color="#FFF58529"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFDD2A7B"
+                    android:offset="0.38" />
+                <item
+                    android:color="#FF8134AF"
+                    android:offset="0.72" />
+                <item
+                    android:color="#FF515BD4"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Camera outer rounded frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17.5,11L30.5,11A6.5,6.5 0 0,1 37,17.5L37,30.5A6.5,6.5 0 0,1 30.5,37L17.5,37A6.5,6.5 0 0,1 11,30.5L11,17.5A6.5,6.5 0 0,1 17.5,11Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.8" />
+
+    <!-- Center camera lens -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,18.2A5.8,5.8 0 1,1 23.99,18.2Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.8" />
+
+    <!-- Top-right flash dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31.6,14.8A1.6,1.6 0 1,1 31.59,14.8Z" />
+</vector>
